@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="t d">
   <title id="t">KPHD Index</title>
-  <desc id="d">The KPHD Index: 18 projects, 6 place types, 5 stages, 27 Field Notes. Live at kelliepatry.com/index. Updated 2026-11-28.</desc>
+  <desc id="d">The KPHD Index: 42 projects, 6 place types, 5 stages, 27 Field Notes. Live at kelliepatry.com/index. Updated 2026-11-28.</desc>
   <style>
     .m{font-family:'Space Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace}
     .scan{animation:scan 3.2s cubic-bezier(.6,0,.3,1) infinite}
@@ -29,7 +29,7 @@
   </svg>
 
   <g class="m">
-    <text x="72"  y="312" font-size="44" font-weight="700" fill="#F4F4F2">18</text>
+    <text x="72"  y="312" font-size="44" font-weight="700" fill="#F4F4F2">42</text>
     <text x="72"  y="338" font-size="13" letter-spacing="2.6" fill="#A6A6A3">PROJECTS</text>
     <text x="272" y="312" font-size="44" font-weight="700" fill="#F4F4F2">06</text>
     <text x="272" y="338" font-size="13" letter-spacing="2.6" fill="#A6A6A3">PLACE TYPES</text>

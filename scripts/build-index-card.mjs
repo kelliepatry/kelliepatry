@@ -1,26 +1,62 @@
-// Rebuilds assets/kphd-index-card.svg from the live KPHD Index (kelliepatry.com/index).
-// Projects and Field Notes are counted from the published page; if the fetch fails or
-// looks wrong, the last good counts in assets/index-card.json are kept.
+// Rebuilds the GitHub Index card and profile list from the published KPHD Index.
+// Keep the last successful snapshot if the published list cannot be read.
 import { readFileSync, writeFileSync, existsSync } from "node:fs"
 
 const SRC = "https://kelliepatry.com/index"
 const STATE = "assets/index-card.json"
 const OUT = "assets/kphd-index-card.svg"
+const README = "README.md"
+const START = "<!-- kphd-index:start -->"
+const END = "<!-- kphd-index:end -->"
 const STAGES = ["Discovery", "Design", "Documents + permits", "Build", "Opening"]
 const TYPES = ["Coffee", "Bar", "Restaurant", "Hotel", "Retail + salon", "Kitchen + workplace"]
+
+function readProjectRows(html) {
+    const section = html.match(/<section\b(?=[^>]*\bid="studio-index")[^>]*>([\s\S]*?)<\/section>/)?.[1]
+    const listItems = [...(section ?? "").matchAll(/<li\b[^>]*>([\s\S]*?)<\/li>/g)]
+    if (listItems.length < 5) throw new Error("published project list is missing or incomplete")
+
+    return listItems.map(([, item]) => {
+        const linked = item.match(/^\s*<a\b[^>]*\bhref="(\/projects\/[a-z0-9-]+)"[^>]*>([^<>]+)<\/a>/)
+        const name = linked?.[2] ?? item.match(/^\s*<span\b[^>]*>([^<>]+)<\/span>/)?.[1]
+        if (!name) throw new Error("could not read a published project name")
+        const details = item.match(/<div\b[^>]*>([^<>]*)<\/div>\s*$/)?.[1] ?? ""
+        return { name, path: linked?.[1], details }
+    })
+}
+
+function tableCell(text) {
+    return text.replace(/[\\|\x60*_[\]~]/g, char => "&#" + char.charCodeAt(0) + ";")
+}
 
 const prev = existsSync(STATE) ? JSON.parse(readFileSync(STATE, "utf8")) : { projects: 17, notes: 14 }
 let projects = prev.projects, notes = prev.notes, source = "cached"
 try {
-    const res = await fetch(SRC, { headers: { "user-agent": "kphd-index-card" } })
+    const res = await fetch(SRC, { headers: { "user-agent": "kphd-index-card" }, signal: AbortSignal.timeout(15000) })
     if (!res.ok) throw new Error("HTTP " + res.status)
     const html = await res.text()
-    const uniq = (re) => new Set([...html.matchAll(re)].map((m) => m[1])).size
-    const p = uniq(/\/projects\/([a-z0-9-]+)/g)
-    const n = uniq(/\/notes\/([a-z0-9-]+)/g)
-    if (p >= 5 && n >= 3) { projects = p; notes = n; source = "live" }
-    else console.warn(`implausible counts p=${p} n=${n}; keeping previous`)
-} catch (e) { console.warn("fetch failed:", e.message, "— keeping previous counts") }
+    const rows = readProjectRows(html)
+    const noteCount = new Set([...html.matchAll(/\/notes\/([a-z0-9-]+)/g)].map(match => match[1])).size
+    const readme = readFileSync(README, "utf8")
+    const start = readme.indexOf(START)
+    const end = readme.indexOf(END)
+    if (start < 0 || end < start || readme.lastIndexOf(START) !== start || readme.lastIndexOf(END) !== end) {
+        throw new Error("expected one project-list block in README.md")
+    }
+    const table = ["| Project | Type and location |", "|---|---|"]
+    for (const { name, path, details } of rows) {
+        const label = tableCell(name)
+        const project = path ? "[" + label + "](https://kelliepatry.com" + path + ")" : label
+        table.push("| " + project + " | " + tableCell(details) + " |")
+    }
+    const nextReadme = readme.slice(0, start + START.length) + "\n\n" + table.join("\n") + "\n\n" + readme.slice(end)
+    if (nextReadme !== readme) writeFileSync(README, nextReadme)
+    projects = rows.length
+    if (noteCount >= 3) notes = noteCount
+    source = "live"
+} catch (e) {
+    console.warn("Index refresh failed:", e.message, "— keeping previous snapshot")
+}
 
 const pad = (x) => String(x).padStart(2, "0")
 const stamp = new Date().toLocaleDateString("en-CA", { timeZone: "America/Los_Angeles" })

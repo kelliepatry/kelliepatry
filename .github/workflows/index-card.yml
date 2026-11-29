@@ -1,4 +1,4 @@
-name: Refresh KPHD Index card
+name: Refresh KPHD Index
 
 on:
   schedule:
@@ -24,5 +24,5 @@ jobs:
         run: |
           git config user.name "kphd-index-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/kphd-index-card.svg assets/index-card.json
-          git diff --cached --quiet || (git commit -m "Refresh KPHD Index card" && git push)
+          git add README.md assets/kphd-index-card.svg assets/index-card.json
+          git diff --cached --quiet || (git commit -m "Refresh KPHD Index" && git push)

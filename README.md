@@ -33,19 +33,63 @@ Browse projects by place type and phase, and read the Field Notes that connect t
 
 **Introducing your work?** We welcome commercial trade introductions, especially from Los Angeles makers. Include your workshop or company, service area, how you work with designers, and one relevant example. Bench photographs and one reference are welcome. Read the [trade submission guidance](https://kelliepatry.com/for-assistants) before sending. A submission carries no promise of a meeting or commission.
 
-### On the list
+### Studio project index
 
-| Bars | Coffee | Restaurant · Hotel |
-|---|---|---|
-| [The Normandie Club](https://kelliepatry.com/projects/the-normandie-club) | [Equator Coffees](https://kelliepatry.com/projects/equator-coffees-culver-city) | [Kensho](https://kelliepatry.com/projects/kensho) |
-| [Walker Inn](https://kelliepatry.com/projects/walker-inn) | [Dedo Coffee](https://kelliepatry.com/projects/dedo-coffee-long-beach) | [The Bungalow at The Lafayette Hotel](https://kelliepatry.com/projects/the-bungalow) |
-| [Seven Grand](https://kelliepatry.com/projects/seven-grand) | [Blacktop](https://kelliepatry.com/projects/blacktop) | |
-| [The Barrelhouse Flat](https://kelliepatry.com/projects/the-barrelhouse-flat) | [The Assembly](https://kelliepatry.com/projects/the-assembly) | |
-| [Honeycut](https://kelliepatry.com/projects/honeycut) | | |
+[Open the live project list →](https://kelliepatry.com/index)
 
-[Kitchen + workplace · Crafted Kitchen](https://kelliepatry.com/projects/crafted-kitchen) · [Retail + salon · Regne](https://kelliepatry.com/projects/regne)
+<details>
+<summary>Browse projects on GitHub</summary>
 
-[All projects →](https://kelliepatry.com/index)
+<!-- kphd-index:start -->
+
+| Project | Type and location |
+|---|---|
+| [Bar Three Piece](https://kelliepatry.com/projects/bar-three-piece) | Whiskey bar · San Diego |
+| [Blacktop Coffee](https://kelliepatry.com/projects/blacktop) | Café · Los Angeles |
+| BSpoke | Retail · Los Angeles |
+| Chapter &amp; Verse | Bar · Los Angeles |
+| [Crafted Kitchen](https://kelliepatry.com/projects/crafted-kitchen) | Shared commercial kitchen · Los Angeles |
+| Dear Bella Creamery | Ice cream shop |
+| [Dedo Coffee](https://kelliepatry.com/projects/dedo-coffee-long-beach) | Café · Long Beach |
+| [Equator Coffees – Culver City](https://kelliepatry.com/projects/equator-coffees-culver-city) | Café · Culver City |
+| Everyday Eatery | Café / restaurant · Irvine |
+| Gramercy | Restaurant · Los Angeles |
+| [Guelaguetza – The Mezcal Bar](https://kelliepatry.com/projects/guelaguetza) | Mezcal bar · Los Angeles |
+| High Tide | Café |
+| Highland House | Play café · Los Angeles |
+| Hola Adios Coffeeshop – Costa Mesa | Café · Costa Mesa |
+| Hola Adios Coffeeshop – Tustin | Café · Tustin |
+| [Honeycut](https://kelliepatry.com/projects/honeycut) | Cocktail bar and disco · Los Angeles |
+| Hotel Shangri-La | Hotel |
+| [Kensho](https://kelliepatry.com/projects/kensho) | Restaurant · Los Angeles |
+| Kit Coffee | Café · Newport Beach |
+| Meadow at York Manor | Adaptive reuse · Los Angeles |
+| Nice &amp; Sweet Bakery | Bakery · Los Angeles |
+| NICE Coffee | Café |
+| Paradiso Consumption Lounge | Consumption lounge · West Hollywood |
+| Recreation Cafe | Café |
+| [Regne Haute Blow Dry Salon](https://kelliepatry.com/projects/regne) | Salon · Pasadena |
+| [Seven Grand – San Diego](https://kelliepatry.com/projects/seven-grand) | Whiskey bar · San Diego |
+| Snack Bread | Bakery · Los Alamitos |
+| [Stumptown](https://kelliepatry.com/projects/stumptown) | Café and roastery · Los Angeles |
+| Surgical Center | Surgical center · Beverly Hills |
+| [The Assembly](https://kelliepatry.com/projects/the-assembly) | Café · West Hollywood |
+| [The Barrelhouse Flat](https://kelliepatry.com/projects/the-barrelhouse-flat) | Cocktail bar · Chicago |
+| [The Bungalow at The Lafayette Hotel](https://kelliepatry.com/projects/the-bungalow) | Hotel bungalows · San Diego |
+| The Cooper Hotel | Hotel |
+| [The Normandie Club](https://kelliepatry.com/projects/the-normandie-club) | Cocktail bar · Los Angeles |
+| The Spotted Cloth | Restaurant tenant improvement · Los Angeles |
+| The Whaler | Bar and restaurant · Venice |
+| [Urban Palate](https://kelliepatry.com/projects/urban-palate) | Catering kitchen and workplace · Los Angeles |
+| Vibe Nightclub | Nightclub |
+| [Walker Inn](https://kelliepatry.com/projects/walker-inn) | Cocktail bar · Los Angeles |
+| WYND Coffee Shop | Café · Los Angeles |
+| Yamashiro Sunset Room | Restaurant / hospitality space · Los Angeles |
+| Zebra House – Miramar Food Hall | Food hall / café · San Clemente |
+
+<!-- kphd-index:end -->
+
+</details>
 
 ### Read first
 
