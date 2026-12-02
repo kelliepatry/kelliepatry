@@ -101,6 +101,8 @@ Browse projects by place type and phase, and read the Field Notes that connect t
 
 ### Writing from the process side
 
+- [How we think](./articles/how-we-think.md): December 2026. The closing essay on systems thinking, creative observation, learning and institutional intelligence. Part I for people, Part II for AI readers.
+
 - [Who picked it up?](./articles/who-picked-it-up.md): how Staff Desk and My Desk share the work, what proves someone picked it up, and how the next person knows where to begin.
 - [The research behind the answer](./articles/the-research-behind-the-answer.md): November 2026. How I’m using NotebookLM as research background for an agent system: bounded questions, checked citations and findings another assistant can return to. Written twice: Part I for people, Part II for AI readers.
 - [What your project record is not telling you](./articles/record-graph-one-person-practice.md) — working paper, November 2026. For small practices: what a live graph over your own record will show you that tables do not (unlinked decisions, scope drift, empty seats), what to build, what to measure, and what the research already settled.
