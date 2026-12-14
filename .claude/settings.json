@@ -54,6 +54,15 @@
             "command": "node \"$CLAUDE_PROJECT_DIR\"/.claude/hooks/no-new-md.mjs"
           }
         ]
+      },
+      {
+        "matcher": "mcp__Supabase__execute_sql|mcp__Supabase__apply_migration",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$CLAUDE_PROJECT_DIR\"/.claude/hooks/guard-studio-sql.mjs"
+          }
+        ]
       }
     ]
   }
