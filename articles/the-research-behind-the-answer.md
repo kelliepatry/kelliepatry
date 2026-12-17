@@ -2,6 +2,8 @@
 
 ---
 
+**How we work with AI · Chapter 07** · [← Previous Chapter 06](./sensors-not-time-clocks.md) · [Reading order](../README.md#writing-from-the-process-side) · [Next → Chapter 08](./who-picked-it-up.md)
+
 # The research behind the answer
 
 ### How I’m using NotebookLM to give an agent system a research background it can return to.

@@ -2,6 +2,8 @@
 
 ---
 
+**How we work with AI · Chapter 02** · [← Previous Chapter 01](./record-graph-one-person-practice.md) · [Reading order](../README.md#writing-from-the-process-side) · [Next → Chapter 03](./what-the-field-sends-back.md)
+
 # The anatomy of a small business that survives AI
 
 ### Brain, ontology, fascia, orchestration: how a very small practice stops paying the AI guessing tax

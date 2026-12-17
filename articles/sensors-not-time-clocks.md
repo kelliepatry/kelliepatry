@@ -2,6 +2,8 @@
 
 ---
 
+**How we work with AI · Chapter 06** · [← Previous Chapter 05](./build-the-fleet.md) · [Reading order](../README.md#writing-from-the-process-side) · [Next → Chapter 07](./the-research-behind-the-answer.md)
+
 # Sensors, not time clocks
 
 ### After the fleet: the builder stops grading its own work, the staff stop punching a clock, and the owner gets a different job

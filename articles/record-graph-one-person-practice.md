@@ -2,6 +2,8 @@
 
 ---
 
+**How we work with AI · Chapter 01** · [Reading order](../README.md#writing-from-the-process-side) · [Next → Chapter 02](./anatomy-of-a-small-business-that-survives-ai.md)
+
 # What your project record is not telling you
 
 ### A record graph for a small design practice

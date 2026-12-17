@@ -2,6 +2,8 @@
 
 ---
 
+**How we work with AI · Chapter 05** · [← Previous Chapter 04](./flip-the-paper.md) · [Reading order](../README.md#writing-from-the-process-side) · [Next → Chapter 06](./sensors-not-time-clocks.md)
+
 # Build the fleet
 
 ### How to educate the newly sanctioned AI power vibe coder: stop asking the model to power through, build the workers, and wire everything together

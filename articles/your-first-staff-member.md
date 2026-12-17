@@ -2,6 +2,8 @@
 
 ---
 
+**How we work with AI · Guide 02** · [← Previous Guide 01](./your-first-worker.md) · [Reading order](../README.md#writing-from-the-process-side)
+
 # Your first staff member: what it is, what scheduling it means, and how it uses email
 
 ### Setting up one virtual staff member, deciding what wakes it, and letting it work through email without handing it your inbox

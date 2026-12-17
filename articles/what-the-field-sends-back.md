@@ -2,6 +2,8 @@
 
 ---
 
+**How we work with AI · Chapter 03** · [← Previous Chapter 02](./anatomy-of-a-small-business-that-survives-ai.md) · [Reading order](../README.md#writing-from-the-process-side) · [Next → Chapter 04](./flip-the-paper.md)
+
 # What the field sends back
 
 ### The knife, the tax and the tending: how a small practice stopped repairing its record and started keeping it alive

@@ -1,3 +1,5 @@
+**How we work with AI · Chapter 08** · [← Previous Chapter 07](./the-research-behind-the-answer.md) · [Reading order](../README.md#writing-from-the-process-side) · [Next → Chapter 09](./how-we-think.md)
+
 # Who picked it up?
 
 *What happened when I stopped using my own attention to connect the work.*

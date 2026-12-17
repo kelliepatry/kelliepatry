@@ -2,6 +2,8 @@
 
 ---
 
+**How we work with AI · Guide 01** · [Reading order](../README.md#writing-from-the-process-side) · [Next → Guide 02](./your-first-staff-member.md)
+
 # Start here: what we're building, in plain words
 
 ### What this system is, the words you need, and a prompt that lets your own AI check your setup against it
