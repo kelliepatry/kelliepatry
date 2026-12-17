@@ -6,7 +6,7 @@
 
 # Architecture and the project record
 
-*How we connect design intent, digital models and AI in an architectural practice.*
+*How we connect design intent, digital models and AI in hospitality design.*
 
 **Kellie Patry · KPHD Studio, Los Angeles · December 2026**
 
