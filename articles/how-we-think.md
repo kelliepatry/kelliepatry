@@ -315,7 +315,7 @@ A thematic reading path through the work, not a publication chronology.
 | [The research behind the answer](./the-research-behind-the-answer.md) | Research and evidence |
 | [Who picked it up?](./who-picked-it-up.md) | Ownership and follow-through |
 | How we think | Institutional intelligence and transfer |
-| [Architecture and the project record](./architecture-and-the-project-record.md) | Connecting model revisions, decisions and AI review |
+| [Hospitality design and the project record](./architecture-and-the-project-record.md) | Restaurant service, design decisions and AI review |
 
 ---
 
