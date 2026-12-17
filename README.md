@@ -103,7 +103,7 @@ Browse projects by place type and phase, and read the Field Notes that connect t
 
 #### How we work with AI
 
-Read Chapters 01–09 in order, or start with the two hands-on guides below to build your first worker.
+Read Chapters 01–10 in order, or start with the two hands-on guides below to build your first worker.
 
 - **Chapter 01** · [What your project record is not telling you](./articles/record-graph-one-person-practice.md) — working paper, November 2026. For small practices: what a live graph over your own record will show you that tables do not (unlinked decisions, scope drift, empty seats), what to build, what to measure, and what the research already settled.
 - **Chapter 02** · [The anatomy of a small business that survives AI](./articles/anatomy-of-a-small-business-that-survives-ai.md): a joint article with Claude, November 2026. Brain, ontology, fascia, orchestration: why AI guesses in a small firm and the four layers that stop it. Written twice: Part I for people, Part II for AI readers.
@@ -113,7 +113,8 @@ Read Chapters 01–09 in order, or start with the two hands-on guides below to b
 - **Chapter 06** · [Sensors, not time clocks](./articles/sensors-not-time-clocks.md): with Claude, November 2026. After the fleet: the builder never grades its own work, AI staff wake on a change instead of a schedule, and the owner's job becomes intention, decisions and release. Written twice: Part I for people, Part II for AI readers.
 - **Chapter 07** · [The research behind the answer](./articles/the-research-behind-the-answer.md): November 2026. How I’m using NotebookLM as research background for an agent system: bounded questions, checked citations and findings another assistant can return to. Written twice: Part I for people, Part II for AI readers.
 - **Chapter 08** · [Who picked it up?](./articles/who-picked-it-up.md): how Staff Desk and My Desk share the work, what proves someone picked it up, and how the next person knows where to begin.
-- **Chapter 09** · [How we think](./articles/how-we-think.md): December 2026. The closing essay on systems thinking, creative observation, learning and institutional intelligence. Part I for people, Part II for AI readers.
+- **Chapter 09** · [How we think](./articles/how-we-think.md): December 2026. An essay on systems thinking, creative observation, learning and institutional intelligence. Part I for people, Part II for AI readers.
+- **Chapter 10** · [What comes with the door?](./articles/what-comes-with-the-door.md) — From a seat in a café to the price of an opening. How to change AI models and keep the design decision.
 
 #### Hands-on guides
 
