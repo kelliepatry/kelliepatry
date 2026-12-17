@@ -4,13 +4,13 @@
 
 **How we work with AI · Chapter 10** · [← Previous Chapter 09](./how-we-think.md) · [Reading order](../README.md#writing-from-the-process-side)
 
-# Architecture and the project record
+# Hospitality design and the project record
 
-*How we connect design intent, digital models and AI in hospitality design.*
+*How we use AI to keep decisions about guest experience and service in view as a restaurant design evolves.*
 
 **Kellie Patry · KPHD Studio, Los Angeles · December 2026**
 
-![A white architectural model resolves into blue wireframe geometry and a field of points.](../assets/ch10-model.jpg)
+![A white scale model resolves into blue wireframe geometry and a field of points.](../assets/ch10-model.jpg)
 
 *01 · Physical form, digital geometry and spatial data. A conceptual study.*
 
@@ -18,11 +18,11 @@
 
 ## Part I — For people
 
-### What a model can tell us
+### Designing for a full dining room
 
-When I move a stair in a model, I can see almost immediately what I’ve done to the room. I can look across the space from the entrance, walk the route to the upper level and study the section to see where the light will fall.
+When I design a restaurant, I want to know what happens at the height of dinner service. Where do guests wait when their table isn’t ready? Can the host lead a party upstairs while a server carries dinner to the table nearest the stairs?
 
-It takes considerably longer to understand what I’ve changed for everyone else.
+Moving the foot of the stair a few feet might give the host more room. I can test that in the model. It takes longer to see which decisions the rest of the team made around the original layout.
 
 The operator may have agreed to a seating plan based on the previous location. The estimator may have priced the original length of guardrail. The person drawing the reflected ceiling plan may be working over a floor plan I’ve just revised.
 
