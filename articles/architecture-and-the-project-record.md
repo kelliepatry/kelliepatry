@@ -56,6 +56,10 @@ For the stair, I’d start by giving it an identifier that stays with it when it
 
 That’s the beginning of a **knowledge graph** for the practice. The **taxonomy** helps us find a stair among the things we design. The **ontology** describes how a stair connects levels, appears in drawings and figures in an estimate. The graph records those relationships for this particular stair. A shared vocabulary helps us name things consistently.[^names] A history of how each record was produced lets us trace a revision to its source.[^history]
 
+![An exploded drawing of a wall opening, frame, door leaf and hardware. Red lines link each element to a separate record.](../assets/ch10-door.jpg)
+
+*03 · The same relationships at the scale of an assembly. If the hardware changes, I want to see which specification and price need review while keeping the frame and leaf records intact.*
+
 The hardest part for me is deciding which of those relationships are worth maintaining. Every fact we ask someone to enter creates a small obligation for the life of the project. I’d start with the information we repeatedly have to stop and reconstruct.
 
 ### Where AI comes in
@@ -111,7 +115,7 @@ A useful measure is how many corrections a person has to make before passing the
 [^names]: W3C, [SKOS Simple Knowledge Organization System Primer](https://www.w3.org/TR/skos-primer/), on labels and semantic relationships.
 [^history]: W3C, [PROV-DM: The PROV Data Model](https://www.w3.org/TR/prov-dm/), on entities, activities, agents and derivation.
 
-*Both illustrations were generated with AI for this essay.*
+*All three illustrations were generated with AI for this essay.*
 
 [← How we think](./how-we-think.md) · [Read the series](../README.md#writing-from-the-process-side)
 
