@@ -2,7 +2,7 @@
 
 ---
 
-**How we work with AI · Chapter 09** · [← Previous Chapter 08](./who-picked-it-up.md) · [Reading order](../README.md#writing-from-the-process-side)
+**How we work with AI · Chapter 09** · [← Previous Chapter 08](./who-picked-it-up.md) · [Reading order](../README.md#writing-from-the-process-side) · [Next → Chapter 10](./architecture-and-the-project-record.md)
 
 # How we think
 
@@ -315,6 +315,7 @@ A thematic reading path through the work, not a publication chronology.
 | [The research behind the answer](./the-research-behind-the-answer.md) | Research and evidence |
 | [Who picked it up?](./who-picked-it-up.md) | Ownership and follow-through |
 | How we think | Institutional intelligence and transfer |
+| [Architecture and the project record](./architecture-and-the-project-record.md) | Connecting model revisions, decisions and AI review |
 
 ---
 
