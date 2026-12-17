@@ -2,6 +2,8 @@
 
 ---
 
+**How we work with AI · Chapter 09** · [← Previous Chapter 08](./who-picked-it-up.md) · [Reading order](../README.md#writing-from-the-process-side)
+
 # How we think
 
 ### The Architecture of Institutional Intelligence

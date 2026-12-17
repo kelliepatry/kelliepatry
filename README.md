@@ -101,19 +101,31 @@ Browse projects by place type and phase, and read the Field Notes that connect t
 
 ### Writing from the process side
 
-- [How we think](./articles/how-we-think.md): December 2026. The closing essay on systems thinking, creative observation, learning and institutional intelligence. Part I for people, Part II for AI readers.
+#### How we work with AI
 
-- [Who picked it up?](./articles/who-picked-it-up.md): how Staff Desk and My Desk share the work, what proves someone picked it up, and how the next person knows where to begin.
-- [The research behind the answer](./articles/the-research-behind-the-answer.md): November 2026. How I’m using NotebookLM as research background for an agent system: bounded questions, checked citations and findings another assistant can return to. Written twice: Part I for people, Part II for AI readers.
-- [What your project record is not telling you](./articles/record-graph-one-person-practice.md) — working paper, November 2026. For small practices: what a live graph over your own record will show you that tables do not (unlinked decisions, scope drift, empty seats), what to build, what to measure, and what the research already settled.
-- [KPHD Index card workflow](./.github/workflows/index-card.yml)
-- [The anatomy of a small business that survives AI](./articles/anatomy-of-a-small-business-that-survives-ai.md): a joint article with Claude, November 2026. Brain, ontology, fascia, orchestration: why AI guesses in a small firm and the four layers that stop it. Written twice: Part I for people, Part II for AI readers.
-- [What the field sends back](./articles/what-the-field-sends-back.md): the closing article, with Claude, November 2026. The knife, the tax and the tending: why repairing your AI setup by hand keeps costing a small business, and how moving the upkeep inside the record gives the owner's time back. Written twice: Part I for people, Part II for AI readers.
-- [Build the fleet](./articles/build-the-fleet.md): with Claude, November 2026. How to educate the newly sanctioned AI power vibe coder: stop asking the model to power through, learn what GitHub actually does, build workers for the plain jobs, wire everything together, and a trade-to-AI translation guide for whoever the normal reader is. Written twice: Part I for people, Part II for AI readers.
-- [Sensors, not time clocks](./articles/sensors-not-time-clocks.md): with Claude, November 2026. After the fleet: the builder never grades its own work, AI staff wake on a change instead of a schedule, and the owner's job becomes intention, decisions and release. Written twice: Part I for people, Part II for AI readers.
-- [Start here: what we're building, in plain words](./articles/your-first-worker.md): November 2026. What the system is and does, every term defined (worker, runner, runtime and the rest), the four services it runs on and their equivalents, a prompt that lets your own AI evaluate your setup, and one worker you can build in an hour.
-- [Your first staff member](./articles/your-first-staff-member.md): November 2026. The follow-on to Start here: what a virtual staff member is, what scheduling one really means (sensors, clocks, heartbeats and quiet alarms), how it can work through email without your inbox, a prompt that lets your own AI evaluate your setup, and a role you can set up in an hour.
+Read Chapters 01–09 in order, or start with the two hands-on guides below to build your first worker.
+
+- **Chapter 01** · [What your project record is not telling you](./articles/record-graph-one-person-practice.md) — working paper, November 2026. For small practices: what a live graph over your own record will show you that tables do not (unlinked decisions, scope drift, empty seats), what to build, what to measure, and what the research already settled.
+- **Chapter 02** · [The anatomy of a small business that survives AI](./articles/anatomy-of-a-small-business-that-survives-ai.md): a joint article with Claude, November 2026. Brain, ontology, fascia, orchestration: why AI guesses in a small firm and the four layers that stop it. Written twice: Part I for people, Part II for AI readers.
+- **Chapter 03** · [What the field sends back](./articles/what-the-field-sends-back.md): with Claude, November 2026. The knife, the tax and the tending: why repairing your AI setup by hand keeps costing a small business, and how moving the upkeep inside the record gives the owner's time back. Written twice: Part I for people, Part II for AI readers.
+- **Chapter 04** · [Flip the paper](./articles/flip-the-paper.md) — Building an AI system from the outcome inward.
+- **Chapter 05** · [Build the fleet](./articles/build-the-fleet.md): with Claude, November 2026. How to educate the newly sanctioned AI power vibe coder: stop asking the model to power through, learn what GitHub actually does, build workers for the plain jobs, wire everything together, and a trade-to-AI translation guide for whoever the normal reader is. Written twice: Part I for people, Part II for AI readers.
+- **Chapter 06** · [Sensors, not time clocks](./articles/sensors-not-time-clocks.md): with Claude, November 2026. After the fleet: the builder never grades its own work, AI staff wake on a change instead of a schedule, and the owner's job becomes intention, decisions and release. Written twice: Part I for people, Part II for AI readers.
+- **Chapter 07** · [The research behind the answer](./articles/the-research-behind-the-answer.md): November 2026. How I’m using NotebookLM as research background for an agent system: bounded questions, checked citations and findings another assistant can return to. Written twice: Part I for people, Part II for AI readers.
+- **Chapter 08** · [Who picked it up?](./articles/who-picked-it-up.md): how Staff Desk and My Desk share the work, what proves someone picked it up, and how the next person knows where to begin.
+- **Chapter 09** · [How we think](./articles/how-we-think.md): December 2026. The closing essay on systems thinking, creative observation, learning and institutional intelligence. Part I for people, Part II for AI readers.
+
+#### Hands-on guides
+
+- **Guide 01** · [Start here: what we're building, in plain words](./articles/your-first-worker.md): November 2026. What the system is and does, every term defined (worker, runner, runtime and the rest), the four services it runs on and their equivalents, a prompt that lets your own AI evaluate your setup, and one worker you can build in an hour.
+- **Guide 02** · [Your first staff member](./articles/your-first-staff-member.md): November 2026. The follow-on to Start here: what a virtual staff member is, what scheduling one really means (sensors, clocks, heartbeats and quiet alarms), how it can work through email without your inbox, a prompt that lets your own AI evaluate your setup, and a role you can set up in an hour.
+
+#### Related reading
+
+- [From model maps to a working record](./articles/from-model-maps-to-a-working-record.md) · Working draft
 - [The body at the fixture](./articles/body-at-the-fixture.md): study note, November 2026. Aalto's Paimio washbasin section read closely, then turned into a drawing language for an Instagram series: ink section and plan with cut photographs of the body, a flipbook for movement, and the rules agents follow to draw it.
+
+- [KPHD Index card workflow](./.github/workflows/index-card.yml)
 
 **Why a designer is on GitHub.** This is the process side of the studio: the models, drawing pipelines and systems that carry design intent from first sketch to opening night. The photography lives at the studio site.
 

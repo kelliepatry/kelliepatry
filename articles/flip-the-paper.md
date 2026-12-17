@@ -2,6 +2,8 @@
 
 ---
 
+**How we work with AI · Chapter 04** · [← Previous Chapter 03](./what-the-field-sends-back.md) · [Reading order](../README.md#writing-from-the-process-side) · [Next → Chapter 05](./build-the-fleet.md)
+
 # Flip the paper
 
 ### Building the fascia of an AI system from the outcome inward
