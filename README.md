@@ -114,7 +114,7 @@ Read Chapters 01–10 in order, or start with the two hands-on guides below to b
 - **Chapter 07** · [The research behind the answer](./articles/the-research-behind-the-answer.md): November 2026. How I’m using NotebookLM as research background for an agent system: bounded questions, checked citations and findings another assistant can return to. Written twice: Part I for people, Part II for AI readers.
 - **Chapter 08** · [Who picked it up?](./articles/who-picked-it-up.md): how Staff Desk and My Desk share the work, what proves someone picked it up, and how the next person knows where to begin.
 - **Chapter 09** · [How we think](./articles/how-we-think.md): December 2026. An essay on systems thinking, creative observation, learning and institutional intelligence. Part I for people, Part II for AI readers.
-- **Chapter 10** · [What comes with the door?](./articles/what-comes-with-the-door.md) — From a seat in a café to the price of an opening. How to change AI models and keep the design decision.
+- **Chapter 10** · [Architecture and the project record](./articles/architecture-and-the-project-record.md) — How a studio connects design intent, model revisions and AI review.
 
 #### Hands-on guides
 
