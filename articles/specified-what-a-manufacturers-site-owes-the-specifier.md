@@ -202,6 +202,7 @@ Return one record per variant, using the fields of the [template](../examples/sp
 | Article | Focus |
 |---|---|
 | What a manufacturer's website owes the specifier (this article) | The requirements, by category, for people and for AI models |
+| [Light is a system, not a fixture](./specified-light-is-a-system-not-a-fixture.md) | The same method for lighting: photometry, controls, color and listings |
 
 ---
 

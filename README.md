@@ -121,6 +121,7 @@ Read Chapters 01–10 in order, or start with the two hands-on guides below to b
 A series on what manufacturers owe the people and tools that specify from them.
 
 - **Article 01** · [What a manufacturer's website owes the specifier](./articles/specified-what-a-manufacturers-site-owes-the-specifier.md): December 2026. Part 01 for manufacturers, Part 02 for AI models, with a [tile spec sheet template](./examples/specified/tile-spec-sheet-template.xlsx).
+- **Article 02** · [Light is a system, not a fixture](./articles/specified-light-is-a-system-not-a-fixture.md): December 2026. The same method applied to lighting: photometry, dimming, color quality and listings, with a [lighting spec sheet template](./examples/specified/lighting-spec-sheet-template.xlsx).
 
 #### Hands-on guides
 
