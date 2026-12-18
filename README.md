@@ -116,6 +116,12 @@ Read Chapters 01–10 in order, or start with the two hands-on guides below to b
 - **Chapter 09** · [How we think](./articles/how-we-think.md): December 2026. An essay on systems thinking, creative observation, learning and institutional intelligence. Part I for people, Part II for AI readers.
 - **Chapter 10** · [Hospitality design and the project record](./articles/hospitality-design-and-the-project-record.md) — How AI helps track decisions about guests and service as a restaurant design evolves.
 
+#### Specified
+
+A series on what manufacturers owe the people and tools that specify from them.
+
+- **Article 01** · [What a manufacturer's website owes the specifier](./articles/specified-what-a-manufacturers-site-owes-the-specifier.md): December 2026. Part 01 for manufacturers, Part 02 for AI models, with a [tile spec sheet template](./examples/specified/tile-spec-sheet-template.xlsx).
+
 #### Hands-on guides
 
 - **Guide 01** · [Start here: what we're building, in plain words](./articles/your-first-worker.md): November 2026. What the system is and does, every term defined (worker, runner, runtime and the rest), the four services it runs on and their equivalents, a prompt that lets your own AI evaluate your setup, and one worker you can build in an hour.
